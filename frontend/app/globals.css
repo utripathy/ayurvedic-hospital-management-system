@@ -1,0 +1,37 @@
+@import "@fontsource/poppins/400.css";
+@import "@fontsource/playfair-display";
+
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f9f7f2;
+  color: #1f2937;
+  font-family: "Poppins", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Playfair Display", serif;
+}
+
+.section-padding {
+  @apply py-16 md:py-24;
+}
+
+.container-custom {
+  @apply max-w-7xl mx-auto px-4 md:px-8;
+}
+
+.primary-btn {
+  @apply bg-green-700 text-white px-6 py-3 rounded-xl hover:bg-green-800 transition;
+}
+
+.secondary-btn {
+  @apply border border-green-700 text-green-700 px-6 py-3 rounded-xl hover:bg-green-50 transition;
+}
